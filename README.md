@@ -4,7 +4,7 @@
 
 ## About
 
-I work across data analytics, applied machine learning, and client-side web development, turning raw datasets into reproducible models and practical tools. My focus covers exploratory data analysis, operational data reconciliation, multi-output time-series forecasting, and hyperparameter-tuned ensemble and deep learning architectures. On the engineering side, I build self-contained browser utilities and interactive ML workbenches that prioritize privacy, clean preprocessing, and zero unnecessary backend overhead. This profile collects my open-source projects, modeling experiments, and the tools I use regularly.
+I work in data analysis, data science, business intelligence, and applied machine learning, focusing on turning raw data into clear reporting, reliable forecasts, and practical software tools. Across data analyst, data scientist, and BI workflows, my work covers exploratory analysis, dashboarding, time-series forecasting, predictive modeling, and building lightweight web applications for analytical tasks. Here you will find a selection of my projects, modeling experiments, and the stack I use regularly.
 
 ## Skills & Tools
 
