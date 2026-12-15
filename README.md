@@ -4,7 +4,7 @@
 
 ## About
 
-Good analysis turns noisy data into clear decisions or tools people actually use. My work covers data analysis and business intelligence alongside data science and applied machine learning. As a data analyst and BI practitioner, I shape raw tables into clean reporting and readable dashboards. On the data scientist side, I build time-series forecasting models and deep learning pipelines for predictive problems. I also like packaging analytical workflows into lightweight web apps that run with minimal setup. Below is the stack I work with and the projects built around it.
+Hi, I'm Azhar. Welcome to my corner of GitHub. I enjoy turning messy datasets into clear dashboards and reliable forecasting models that people can actually put to use. My work brings together data analyst and business intelligence skills with data science and applied machine learning. From exploratory analysis and KPI reporting to tuned deep learning pipelines and lightweight web apps, I focus on shipping practical tools that are easy to trust and run. Feel free to look around at the stack I use and the projects I have built below.
 
 ## Skills & Tools
 
