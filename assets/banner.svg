@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Azhar Anas - Data Analytics, Applied Machine Learning, and Web Utilities</title>
+  <desc id="banner-desc">Dark slate editorial header banner for Azhar Anas in Jakarta, Indonesia, paired with a minimal observed-to-forecast time-series calibration graphic.</desc>
+
+  <!-- Canvas -->
+  <rect x="0.5" y="0.5" width="959" height="219" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1" />
+
+  <!-- Editorial Typography -->
+  <text x="56" y="88" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8">Azhar Anas</text>
+
+  <rect x="56" y="105" width="44" height="2.5" rx="1.25" fill="#60A5FA" />
+
+  <text x="56" y="137" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Data Analytics  &#183;  Applied Machine Learning  &#183;  Web Utilities</text>
+
+  <text x="56" y="167" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Jakarta, Indonesia  &#183;  @azhar-anas</text>
+
+  <!-- Domain Motif: Observed vs. Forecast Calibration Graphic -->
+  <g>
+    <!-- Minimalist L-frame axes -->
+    <path d="M 644 52 L 644 166 L 900 166" fill="none" stroke="#334155" stroke-width="1" />
+
+    <!-- Horizon split marker -->
+    <line x1="786" y1="56" x2="786" y2="166" stroke="#475569" stroke-width="1" stroke-dasharray="3 4" />
+
+    <!-- Labels -->
+    <text x="654" y="63" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">observed</text>
+    <text x="796" y="63" fill="#60A5FA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">forecast</text>
+
+    <!-- Forecast confidence envelope -->
+    <path d="M 786 108 L 822 92 L 858 82 L 896 66 L 896 96 L 858 106 L 822 110 L 786 108 Z" fill="#60A5FA" fill-opacity="0.12" />
+
+    <!-- Observed series -->
+    <path d="M 648 146 L 676 134 L 704 140 L 732 118 L 760 124 L 786 108" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Forecast series -->
+    <path d="M 786 108 L 822 101 L 858 94 L 896 81" fill="none" stroke="#60A5FA" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Calibration vertices -->
+    <circle cx="732" cy="118" r="2.5" fill="#94A3B8" />
+    <circle cx="786" cy="108" r="3.5" fill="#0F172A" stroke="#F8FAFC" stroke-width="2" />
+    <circle cx="896" cy="81" r="3.5" fill="#60A5FA" />
+  </g>
+</svg>
