@@ -1,14 +1,52 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Azhar Anas: Data Analytics, Applied Machine Learning, and Web Utilities" width="960" height="220" />
-
-  <p>
-    <a href="https://www.linkedin.com/in/azhar-anas"><img src="https://img.shields.io/badge/LinkedIn-azhar--anas-334155?style=flat&labelColor=0F172A" alt="LinkedIn: azhar-anas" height="20" /></a>
-    <a href="https://github.com/azhar-anas"><img src="https://img.shields.io/badge/GitHub-@azhar--anas-334155?style=flat&labelColor=0F172A" alt="GitHub: @azhar-anas" height="20" /></a>
-    <a href="mailto:azharanas2202@gmail.com"><img src="https://img.shields.io/badge/Email-azharanas2202%40gmail.com-334155?style=flat&labelColor=0F172A" alt="Email: azharanas2202@gmail.com" height="20" /></a>
-  </p>
+  <img src="./assets/banner.gif" alt="Animated deep learning neural network, attention arcs, and latent wave visualization" width="900" height="210" />
 </div>
 
-Building data analytics workflows, applied machine learning models, and client-side web utilities. Focused on time-series forecasting, ensemble modeling, and lightweight browser tools.
+## About
+
+I work across data analytics, applied machine learning, and client-side web development, turning raw datasets into reproducible models and practical tools. My focus covers exploratory data analysis, operational data reconciliation, multi-output time-series forecasting, and hyperparameter-tuned ensemble and deep learning architectures. On the engineering side, I build self-contained browser utilities and interactive ML workbenches that prioritize privacy, clean preprocessing, and zero unnecessary backend overhead. This profile collects my open-source projects, modeling experiments, and the tools I use regularly.
+
+## Skills & Tools
+
+**Data & Machine Learning**
+
+<p>
+  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" height="28" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" height="28" />
+  <img src="https://img.shields.io/badge/numpy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" height="28" />
+  <img src="https://img.shields.io/badge/scikit--learn-B45309?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" height="28" />
+  <img src="https://img.shields.io/badge/tensorflow-C2410C?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" height="28" />
+  <img src="https://img.shields.io/badge/pytorch-C23115?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" height="28" />
+  <img src="https://img.shields.io/badge/optuna-1D4ED8?style=for-the-badge&logo=optuna&logoColor=white" alt="Optuna" height="28" />
+  <img src="https://img.shields.io/badge/shap-4F46E5?style=for-the-badge" alt="SHAP" height="28" />
+  <img src="https://img.shields.io/badge/statsmodels-3F51B5?style=for-the-badge" alt="Statsmodels" height="28" />
+  <img src="https://img.shields.io/badge/postgresql-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" height="28" />
+  <img src="https://img.shields.io/badge/bigquery-2563EB?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="BigQuery" height="28" />
+</p>
+
+**BI & Analytics**
+
+<p>
+  <img src="https://img.shields.io/badge/excel-217346?style=for-the-badge" alt="Microsoft Excel" height="28" />
+  <img src="https://img.shields.io/badge/power%20bi-92400E?style=for-the-badge" alt="Power BI" height="28" />
+  <img src="https://img.shields.io/badge/metabase-2B6CB0?style=for-the-badge&logo=metabase&logoColor=white" alt="Metabase" height="28" />
+  <img src="https://img.shields.io/badge/looker%20studio-1D4ED8?style=for-the-badge&logo=looker&logoColor=white" alt="Looker Studio" height="28" />
+</p>
+
+**Web & Deployment**
+
+<p>
+  <img src="https://img.shields.io/badge/typescript-005FA3?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" height="28" />
+  <img src="https://img.shields.io/badge/react-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" height="28" />
+  <img src="https://img.shields.io/badge/vite-5B21B6?style=for-the-badge&logo=vite&logoColor=FFD62E" alt="Vite" height="28" />
+  <img src="https://img.shields.io/badge/tailwind%20css-0E7490?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" height="28" />
+  <img src="https://img.shields.io/badge/streamlit-C82828?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" height="28" />
+  <img src="https://img.shields.io/badge/flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" height="28" />
+  <img src="https://img.shields.io/badge/docker-0369A1?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" height="28" />
+  <img src="https://img.shields.io/badge/cloudflare%20workers-C2410C?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers" height="28" />
+  <img src="https://img.shields.io/badge/git-B93218?style=for-the-badge&logo=git&logoColor=white" alt="Git" height="28" />
+  <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="28" />
+</p>
 
 ## Projects
 
@@ -19,45 +57,3 @@ Building data analytics workflows, applied machine learning models, and client-s
 | **SEL-NNML** | TPE-tuned stacking ensemble with a neural network meta-learner for heart disease prediction (94.0% KHFPD, IEEE ICOT 2025). | [Source](https://github.com/azhar-anas/sel-nnml-heart-disease-prediction) · [Paper](https://doi.org/10.1109/ICOT68409.2025.11425174) |
 | **Commodity Forecasting** | Multi-output (MIMO) LSTM tuned with TPE to forecast daily red chili prices across 6 provinces (~3% MAPE). | [Source](https://github.com/azhar-anas/red-chili-price-forecasting) |
 | **NutriCI OCR** | Nutrition label OCR pipeline combining TensorFlow (SSD ResNet50 FPN) detection and PyTorch (CRNN MobileNet V3). | [Source](https://github.com/NutriCI/mlteam-workspace) |
-
-## Skills & Tools
-
-**Data & Machine Learning**
-
-<p>
-  <img src="https://img.shields.io/badge/Python-1E293B?style=flat&logo=python&logoColor=F8FAFC" alt="Python" height="20" />
-  <img src="https://img.shields.io/badge/Pandas-1E293B?style=flat&logo=pandas&logoColor=F8FAFC" alt="Pandas" height="20" />
-  <img src="https://img.shields.io/badge/NumPy-1E293B?style=flat&logo=numpy&logoColor=F8FAFC" alt="NumPy" height="20" />
-  <img src="https://img.shields.io/badge/Scikit--learn-1E293B?style=flat&logo=scikitlearn&logoColor=F8FAFC" alt="Scikit-learn" height="20" />
-  <img src="https://img.shields.io/badge/TensorFlow-1E293B?style=flat&logo=tensorflow&logoColor=F8FAFC" alt="TensorFlow" height="20" />
-  <img src="https://img.shields.io/badge/PyTorch-1E293B?style=flat&logo=pytorch&logoColor=F8FAFC" alt="PyTorch" height="20" />
-  <img src="https://img.shields.io/badge/Optuna-1E293B?style=flat&logo=optuna&logoColor=F8FAFC" alt="Optuna" height="20" />
-  <img src="https://img.shields.io/badge/SHAP-1E293B?style=flat" alt="SHAP" height="20" />
-  <img src="https://img.shields.io/badge/Statsmodels-1E293B?style=flat" alt="Statsmodels" height="20" />
-  <img src="https://img.shields.io/badge/PostgreSQL-1E293B?style=flat&logo=postgresql&logoColor=F8FAFC" alt="PostgreSQL" height="20" />
-  <img src="https://img.shields.io/badge/BigQuery-1E293B?style=flat&logo=googlebigquery&logoColor=F8FAFC" alt="BigQuery" height="20" />
-</p>
-
-**BI & Analytics**
-
-<p>
-  <img src="https://img.shields.io/badge/Excel-1E293B?style=flat" alt="Microsoft Excel" height="20" />
-  <img src="https://img.shields.io/badge/Power%20BI-1E293B?style=flat" alt="Power BI" height="20" />
-  <img src="https://img.shields.io/badge/Metabase-1E293B?style=flat&logo=metabase&logoColor=F8FAFC" alt="Metabase" height="20" />
-  <img src="https://img.shields.io/badge/Looker%20Studio-1E293B?style=flat&logo=looker&logoColor=F8FAFC" alt="Looker Studio" height="20" />
-</p>
-
-**Web & Deployment**
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-1E293B?style=flat&logo=typescript&logoColor=F8FAFC" alt="TypeScript" height="20" />
-  <img src="https://img.shields.io/badge/React-1E293B?style=flat&logo=react&logoColor=F8FAFC" alt="React" height="20" />
-  <img src="https://img.shields.io/badge/Vite-1E293B?style=flat&logo=vite&logoColor=F8FAFC" alt="Vite" height="20" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-1E293B?style=flat&logo=tailwindcss&logoColor=F8FAFC" alt="Tailwind CSS" height="20" />
-  <img src="https://img.shields.io/badge/Streamlit-1E293B?style=flat&logo=streamlit&logoColor=F8FAFC" alt="Streamlit" height="20" />
-  <img src="https://img.shields.io/badge/Flask-1E293B?style=flat&logo=flask&logoColor=F8FAFC" alt="Flask" height="20" />
-  <img src="https://img.shields.io/badge/Docker-1E293B?style=flat&logo=docker&logoColor=F8FAFC" alt="Docker" height="20" />
-  <img src="https://img.shields.io/badge/Cloudflare%20Workers-1E293B?style=flat&logo=cloudflareworkers&logoColor=F8FAFC" alt="Cloudflare Workers" height="20" />
-  <img src="https://img.shields.io/badge/Git-1E293B?style=flat&logo=git&logoColor=F8FAFC" alt="Git" height="20" />
-  <img src="https://img.shields.io/badge/GitHub-1E293B?style=flat&logo=github&logoColor=F8FAFC" alt="GitHub" height="20" />
-</p>
