@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.gif" alt="Animated deep learning neural network, attention arcs, and rolling time-series forecast visualization" width="900" height="210" />
+  <img src="./assets/banner.gif" alt="Animated deep learning regression network converging to one output neuron with a live numeric readout synchronized to a rolling time-series forecast" width="900" height="210" />
 </div>
 
 ## About
