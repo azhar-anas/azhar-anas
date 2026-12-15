@@ -4,7 +4,7 @@
 
 ## About
 
-I work in data analysis, data science, business intelligence, and applied machine learning, focusing on turning raw data into clear reporting, reliable forecasts, and practical software tools. Across data analyst, data scientist, and BI workflows, my work covers exploratory analysis, dashboarding, time-series forecasting, predictive modeling, and building lightweight web applications for analytical tasks. Here you will find a selection of my projects, modeling experiments, and the stack I use regularly.
+Good analysis turns noisy data into clear decisions or tools people actually use. My work covers data analysis and business intelligence alongside data science and applied machine learning. As a data analyst and BI practitioner, I shape raw tables into clean reporting and readable dashboards. On the data scientist side, I build time-series forecasting models and deep learning pipelines for predictive problems. I also like packaging analytical workflows into lightweight web apps that run with minimal setup. Below is the stack I work with and the projects built around it.
 
 ## Skills & Tools
 
