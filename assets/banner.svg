@@ -1,43 +1,165 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-labelledby="banner-title banner-desc">
   <title id="banner-title">Azhar Anas - Data Analytics, Applied Machine Learning, and Web Utilities</title>
-  <desc id="banner-desc">Dark slate editorial header banner for Azhar Anas in Jakarta, Indonesia, paired with a minimal observed-to-forecast time-series calibration graphic.</desc>
+  <desc id="banner-desc">Minimalist dark slate header banner for Azhar Anas featuring an animated observed-to-forecast time-series calibration graphic.</desc>
+
+  <style>
+    .ring { opacity: 0; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .fade-title {
+        animation: fadeSlide 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.05s both;
+      }
+      .accent-bar {
+        transform-box: fill-box;
+        transform-origin: left center;
+        animation: growX 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.25s both;
+      }
+      .fade-sub {
+        animation: fadeSlide 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.4s both;
+      }
+      .fade-handle {
+        animation: fadeSlide 0.5s cubic-bezier(0.22, 1, 0.36, 1) 0.55s both;
+      }
+      .axes {
+        stroke-dasharray: 410;
+        animation: drawAxes 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+      }
+      .observed-line {
+        stroke-dasharray: 190;
+        animation: drawObserved 1.25s cubic-bezier(0.4, 0, 0.2, 1) 0.65s both;
+      }
+      .node-obs-1 {
+        animation: popIn 0.3s ease-out 0.95s both;
+      }
+      .node-obs-2 {
+        animation: popIn 0.3s ease-out 1.4s both;
+      }
+      .horizon-split {
+        transform-box: fill-box;
+        transform-origin: top center;
+        animation: growY 0.55s cubic-bezier(0.22, 1, 0.36, 1) 1.75s both;
+      }
+      .chart-label {
+        animation: fadeOnly 0.45s ease-out 1.9s both;
+      }
+      .node-pivot {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: popScale 0.35s cubic-bezier(0.22, 1, 0.36, 1) 1.9s both;
+      }
+      .forecast-band {
+        transform-box: fill-box;
+        transform-origin: left center;
+        animation: expandBand 1.05s cubic-bezier(0.22, 1, 0.36, 1) 2.2s both;
+      }
+      .forecast-line {
+        stroke-dasharray: 124;
+        animation: drawForecast 1.15s cubic-bezier(0.22, 1, 0.36, 1) 2.15s both;
+      }
+      .node-target {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: popScale 0.35s cubic-bezier(0.22, 1, 0.36, 1) 3.2s both;
+      }
+      .ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: calibrationPing 1.05s cubic-bezier(0.22, 1, 0.36, 1) 3.3s 1 both;
+      }
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(6px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeOnly {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+    @keyframes growX {
+      from { transform: scaleX(0); }
+      to   { transform: scaleX(1); }
+    }
+    @keyframes growY {
+      from { opacity: 0; transform: scaleY(0); }
+      to   { opacity: 1; transform: scaleY(1); }
+    }
+    @keyframes drawAxes {
+      from { stroke-dashoffset: 410; opacity: 0.4; }
+      to   { stroke-dashoffset: 0; opacity: 1; }
+    }
+    @keyframes drawObserved {
+      from { stroke-dashoffset: 190; }
+      to   { stroke-dashoffset: 0; }
+    }
+    @keyframes drawForecast {
+      from { stroke-dashoffset: 124; }
+      to   { stroke-dashoffset: 0; }
+    }
+    @keyframes expandBand {
+      from { opacity: 0; transform: scaleX(0.15); }
+      to   { opacity: 1; transform: scaleX(1); }
+    }
+    @keyframes popIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+    @keyframes popScale {
+      from { opacity: 0; transform: scale(0.4); }
+      to   { opacity: 1; transform: scale(1); }
+    }
+    @keyframes calibrationPing {
+      0%   { opacity: 0.7; transform: scale(1); }
+      100% { opacity: 0; transform: scale(4); }
+    }
+  </style>
 
   <!-- Canvas -->
-  <rect x="0.5" y="0.5" width="959" height="219" rx="12" fill="#0F172A" stroke="#334155" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="959" height="219" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1" />
 
-  <!-- Editorial Typography -->
-  <text x="56" y="88" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8">Azhar Anas</text>
+  <!-- Editorial Corner Registration Ticks -->
+  <g stroke="#334155" stroke-width="1" fill="none">
+    <path d="M 18 26 L 18 18 L 26 18" />
+    <path d="M 934 18 L 942 18 L 942 26" />
+    <path d="M 18 194 L 18 202 L 26 202" />
+    <path d="M 934 202 L 942 202 L 942 194" />
+  </g>
 
-  <rect x="56" y="105" width="44" height="2.5" rx="1.25" fill="#60A5FA" />
+  <!-- Left Editorial Typography -->
+  <text class="fade-title" x="56" y="88" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.9">Azhar Anas</text>
 
-  <text x="56" y="137" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Data Analytics  &#183;  Applied Machine Learning  &#183;  Web Utilities</text>
+  <rect class="accent-bar" x="56" y="106" width="48" height="2.5" rx="1.25" fill="#60A5FA" />
 
-  <text x="56" y="167" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Jakarta, Indonesia  &#183;  @azhar-anas</text>
+  <text class="fade-sub" x="56" y="138" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">Data Analytics  &#183;  Applied Machine Learning  &#183;  Web Utilities</text>
 
-  <!-- Domain Motif: Observed vs. Forecast Calibration Graphic -->
+  <text class="fade-handle" x="56" y="168" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">@azhar-anas</text>
+
+  <!-- Right Domain Motif: Observed-to-Forecast Calibration Graphic -->
   <g>
     <!-- Minimalist L-frame axes -->
-    <path d="M 644 52 L 644 166 L 900 166" fill="none" stroke="#334155" stroke-width="1" />
+    <path class="axes" d="M 616 50 L 616 168 L 902 168" fill="none" stroke="#334155" stroke-width="1" />
 
     <!-- Horizon split marker -->
-    <line x1="786" y1="56" x2="786" y2="166" stroke="#475569" stroke-width="1" stroke-dasharray="3 4" />
+    <line class="horizon-split" x1="786" y1="54" x2="786" y2="168" stroke="#475569" stroke-width="1" stroke-dasharray="3 4" />
 
-    <!-- Labels -->
-    <text x="654" y="63" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">observed</text>
-    <text x="796" y="63" fill="#60A5FA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">forecast</text>
+    <!-- Axis Labels -->
+    <text class="chart-label" x="626" y="61" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">observed</text>
+    <text class="chart-label" x="796" y="61" fill="#60A5FA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">forecast</text>
 
     <!-- Forecast confidence envelope -->
-    <path d="M 786 108 L 822 92 L 858 82 L 896 66 L 896 96 L 858 106 L 822 110 L 786 108 Z" fill="#60A5FA" fill-opacity="0.12" />
+    <path class="forecast-band" d="M 786 104 L 824 88 L 862 76 L 898 60 L 898 94 L 862 104 L 824 108 L 786 104 Z" fill="#60A5FA" fill-opacity="0.13" />
 
-    <!-- Observed series -->
-    <path d="M 648 146 L 676 134 L 704 140 L 732 118 L 760 124 L 786 108" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Observed historical series -->
+    <path class="observed-line" d="M 622 148 L 656 134 L 688 140 L 722 114 L 754 122 L 786 104" fill="none" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 
     <!-- Forecast series -->
-    <path d="M 786 108 L 822 101 L 858 94 L 896 81" fill="none" stroke="#60A5FA" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
+    <path class="forecast-line" d="M 786 104 L 824 98 L 862 90 L 898 77" fill="none" stroke="#60A5FA" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" />
 
     <!-- Calibration vertices -->
-    <circle cx="732" cy="118" r="2.5" fill="#94A3B8" />
-    <circle cx="786" cy="108" r="3.5" fill="#0F172A" stroke="#F8FAFC" stroke-width="2" />
-    <circle cx="896" cy="81" r="3.5" fill="#60A5FA" />
+    <circle class="node-obs-1" cx="656" cy="134" r="2.25" fill="#94A3B8" />
+    <circle class="node-obs-2" cx="722" cy="114" r="2.5" fill="#94A3B8" />
+    <circle class="node-pivot" cx="786" cy="104" r="3.5" fill="#0F172A" stroke="#F8FAFC" stroke-width="2" />
+    <circle class="ring" cx="898" cy="77" r="3.5" fill="none" stroke="#60A5FA" stroke-width="1.25" />
+    <circle class="node-target" cx="898" cy="77" r="3.5" fill="#60A5FA" />
   </g>
 </svg>
