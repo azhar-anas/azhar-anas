@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.gif" alt="Animated deep learning neural network, attention arcs, and latent wave visualization" width="900" height="210" />
+  <img src="./assets/banner.gif" alt="Animated deep learning neural network, attention arcs, and rolling time-series forecast visualization" width="900" height="210" />
 </div>
 
 ## About
